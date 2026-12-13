@@ -1,0 +1,16 @@
+{
+  "name": "ahmed-chat-mcp-whatsapp-bridge",
+  "version": "0.2.0",
+  "description": "Localhost WhatsApp bridge (Baileys) for ahmed-chat-mcp.",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.24",
+    "https-proxy-agent": "9.1.0",
+    "qrcode": "1.5.4"
+  }
+}

@@ -1,0 +1,26 @@
+# Runtime data, sessions, and databases (keep folder placeholders only)
+data/*
+!data/.gitkeep
+!data/media/
+data/media/*
+!data/media/.gitkeep
+
+*.session
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Environments & secrets
+.env
+.env.*
+.venv/
+venv/
+config.json
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

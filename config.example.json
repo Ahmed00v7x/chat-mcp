@@ -1,0 +1,15 @@
+{
+  "data_dir": "data",
+  "note": "No real credentials belong in this file. WhatsApp sessions are created locally in data/sessions/whatsapp/.",
+  "transcription": {
+    "engine": "faster-whisper",
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8"
+  },
+  "whatsapp": {
+    "bridge": "baileys",
+    "bridge_url": "http://127.0.0.1:8787",
+    "session_dir": "data/sessions/whatsapp"
+  }
+}
